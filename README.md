@@ -13,7 +13,7 @@ through Lammergeier's `any`/`go!` boundary.
 
 ## Requirements
 
-- `lamc` 1.18.0 or newer including 2.x (`>=1.18, <5`).
+- `lamc` 5.0 or newer (`>=5.0, <6`).
 - Go and `protoc` for generating application message types.
 - The package pins `google.golang.org/protobuf` to `v1.36.11`.
 
@@ -22,7 +22,7 @@ through Lammergeier's `any`/`go!` boundary.
 Install directly from Git:
 
 ```bash
-lamc install https://github.com/thallium-solutions/lam-protobuf.git@3.0.5
+lamc install https://github.com/thallium-solutions/lam-protobuf.git@3.1.0
 ```
 
 Install from a local checkout:
